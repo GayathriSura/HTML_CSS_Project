@@ -1,0 +1,152 @@
+body {
+  font-family: 'Segoe UI', sans-serif;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+.navbar {
+  background-color: #000;
+}
+
+.navbar-brand img {
+  width: 30px;
+  height: 30px;
+  border-radius: 50%;
+  object-fit: cover;
+}
+.hero {
+  height: 100vh;
+  background: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)),
+    url("https://img.freepik.com/premium-photo/fresh-fruits-wooden-background_392895-130006.jpg")
+    center/cover no-repeat;
+  display: flex;
+  align-items: center;
+}
+.card img {
+  height: 200px;
+  object-fit: cover;
+}
+
+.card .btn-warning {
+  transition: all 0.3s ease;
+  font-weight: 600;
+}
+
+.card .btn-warning:hover {
+  background-color: #000;
+  color: #ffc107;
+  transform: translateY(-3px);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.25);
+}
+.our-team .card-img-top {
+  height: 260px;
+  width: 100%;
+  object-fit: cover;
+}
+.footer-area {
+  background: #000;
+  color: #ccc;
+  padding: 60px 0 30px;
+}
+
+.footer-title {
+  color: #ffc107;
+  margin-bottom: 20px;
+}
+
+.footer-list {
+  list-style: none;
+  padding: 0;
+}
+
+.footer-list li {
+  margin-bottom: 10px;
+}
+
+.footer-list a {
+  color: #ccc;
+  text-decoration: none;
+}
+
+.footer-list a:hover {
+  color: #ffc107;
+}
+
+.subscribe-form {
+  display: flex;
+}
+
+.subscribe-form input {
+  flex: 1;
+  padding: 8px;
+  border: none;
+}
+
+.subscribe-form button {
+  background: #ffc107;
+  border: none;
+  padding: 8px 15px;
+}
+
+.footer-line {
+  border-color: #333;
+  margin: 30px 0;
+}
+
+.social-icons a {
+  color: #ccc;
+  margin-left: 15px;
+}
+
+.social-icons a:hover {
+  color: #ffc107;
+}
+.best-deals {
+  background: #fff;
+}
+
+.best-deals img {
+  box-shadow: 0 12px 35px rgba(0, 0, 0, 0.2);
+}
+
+.best-deals h2 {
+  line-height: 1.3;
+}
+
+.best-deals p,
+.best-deals h2,
+.best-deals h6 {
+  color: #000;
+}
+
+.off-text {
+  color: #000;
+  font-weight: 800;
+  border-bottom: 3px solid #000;
+  padding-bottom: 3px;
+}
+.discount-deals {
+  background: linear-gradient(rgba(0,0,0,0.8), rgba(0,0,0,0.8)),
+    url("https://img.freepik.com/premium-photo/fresh-fruits-wooden-background_392895-130006.jpg")
+    center/cover no-repeat;
+}
+
+.discount-highlight {
+  color: #ffc107;
+  font-weight: 800;
+}
+
+.discount-img img {
+  box-shadow: 0 12px 35px rgba(0, 0, 0, 0.5);
+}
+
+.discount-text h2 {
+  line-height: 1.3;
+}
+.about-fruitkha img {
+  max-width: 350px;   
+  width: 100%;
+  display: block;
+  margin: auto;       
+}
